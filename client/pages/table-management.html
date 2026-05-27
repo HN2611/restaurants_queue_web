@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="../css/output.css">
+
+<link rel="stylesheet"
+href="../css/style.css">
+
+<title>Table Management</title>
+
+</head>
+
+<body>
+
+<div class="screen-container">
+
+  <!-- HEADER -->
+
+  <section class="staff-header">
+
+    <h1>TABLE MANAGEMENT</h1>
+
+    <div class="staff-info">
+
+      <p>
+        Employee:
+        <strong>Anna</strong>
+      </p>
+
+      <p>
+        Position:
+        <strong>Service Staff</strong>
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- TABLE -->
+
+  <section class="queue-table-section">
+
+    <table class="queue-table">
+
+      <thead>
+
+        <tr>
+
+          <th>Table</th>
+          <th>Capacity</th>
+          <th>Status</th>
+          <th>Customer Status</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="managementTableBody">
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+  <!-- SELECTED -->
+
+  <section class="dashboard-info-box">
+
+    <div>
+      Selected Table:
+      <strong id="selectedManagementTable">
+        T02
+      </strong>
+    </div>
+
+    <div>
+      Queue Assign:
+      <strong class="green-text"
+      id="assignedQueue">
+
+        A-027
+
+      </strong>
+    </div>
+
+  </section>
+
+  <!-- BUTTONS -->
+
+  <section class="dashboard-buttons">
+
+    <button id="updateStatusBtn"
+    class="yellow-btn">
+
+      Update Status
+
+    </button>
+
+    <button id="callCustomerBtn"
+    class="green-btn">
+
+      Call Customer
+
+    </button>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="staff-footer">
+    ©HTHN
+  </footer>
+
+</div>
+
+<!-- UPDATE STATUS POPUP -->
+
+<div id="statusPopup"
+class="popup-overlay hidden">
+
+  <div class="popup-box">
+
+    <h2>
+      UPDATE STATUS
+    </h2>
+
+    <select id="statusSelect"
+    class="status-select">
+
+      <option>
+        Far Turn
+      </option>
+
+      <option>
+        Waiting
+      </option>
+
+      <option>
+        Near Turn
+      </option>
+
+    </select>
+
+    <button id="confirmStatusBtn"
+    class="green-popup-btn">
+
+      Confirm
+
+    </button>
+
+  </div>
+
+</div>
+
+<!-- CALL CUSTOMER POPUP -->
+
+<div id="callPopup"
+class="popup-overlay hidden">
+
+  <div class="popup-box">
+
+    <h2>
+      CALL CUSTOMER
+    </h2>
+
+    <p class="call-queue-number">
+
+      Queue Number:
+
+      <strong id="callQueueCode">
+        A-027
+      </strong>
+
+    </p>
+
+    <p>
+      Send Notification To Customer?
+    </p>
+
+    <div class="popup-action-buttons">
+
+      <button id="cancelCallBtn"
+      class="white-popup-btn">
+
+        Cancel
+
+      </button>
+
+      <button id="sendNotificationBtn"
+      class="green-popup-btn">
+
+        Send Notification
+
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="../js/tableManagement.js"></script>
+
+</body>
+</html>

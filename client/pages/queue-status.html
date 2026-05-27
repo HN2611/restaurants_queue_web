@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../css/output.css">
+  <link rel="stylesheet" href="../css/style.css">
+
+  <title>Queue Status</title>
+
+</head>
+
+<body class="bg-[#f4f4f4]">
+
+<div class="screen-container">
+
+  <!-- HEADER -->
+
+  <section class="top-header">
+    <h1>YOUR QUEUE STATUS</h1>
+  </section>
+
+  <!-- QUEUE NUMBER -->
+
+  <div class="queue-number-box">
+    Queue Number:
+    <strong id="queueCode">
+      A-001
+    </strong>
+  </div>
+
+  <!-- STATUS BOX -->
+
+  <section class="status-info-box">
+
+    <div class="status-row">
+      <span>Groups Ahead Of You:</span>
+      <strong id="groupsAhead">0</strong>
+    </div>
+
+    <div class="status-row">
+      <span>Estimated Wait Time:</span>
+      <strong id="statusWaitTime">15 mins</strong>
+    </div>
+
+  </section>
+
+  <!-- NOW SERVING -->
+
+  <div class="serving-box">
+
+    <p>
+      NOW SERVING:
+      <strong id="nowServing">
+        A-001
+      </strong>
+    </p>
+
+  </div>
+
+  <!-- PROGRESS -->
+
+  <div class="progress-wrapper">
+
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <span id="progressPercent">
+      0%
+    </span>
+
+  </div>
+
+  <!-- STATUS -->
+
+  <section class="customer-status-box">
+
+    <p>Status:</p>
+
+    <strong>
+      Waiting For Available Table
+    </strong>
+
+  </section>
+
+  <!-- BUTTONS -->
+
+  <div class="action-buttons">
+
+    <button id="cancelBtn" class="cancel-btn">
+      Cancel
+    </button>
+
+    <button id="refreshBtn" class="refresh-btn">
+      Refresh
+    </button>
+
+  </div>
+
+  <!-- BENEFITS -->
+
+  <section class="benefit-section">
+
+    <p>Benefits:</p>
+
+    <ul>
+      <li>No physical waiting line</li>
+      <li>Realtime queue tracking</li>
+      <li>Notification before your turn</li>
+    </ul>
+
+  </section>
+
+</div>
+
+<!-- POPUP -->
+
+<div id="cancelPopup" class="popup-overlay hidden">
+
+  <div class="popup-box">
+
+    <h2>
+      Are you sure you want to leave queue?
+    </h2>
+
+    <div class="popup-queue-number">
+
+      Queue Number:
+
+      <strong id="popupQueueCode">
+        A-001
+      </strong>
+
+    </div>
+
+    <button id="keepWaitingBtn" class="keep-btn">
+      No, Keep Waiting
+    </button>
+
+    <button id="confirmCancelBtn" class="popup-cancel-btn">
+      Yes, Cancel Queue
+    </button>
+
+  </div>
+
+</div>
+
+<script src="../js/queueStatus.js"></script>
+
+</body>
+</html>

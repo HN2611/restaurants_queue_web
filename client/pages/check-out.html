@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="../css/output.css">
+
+<link rel="stylesheet"
+href="../css/style.css">
+
+<title>Check Out</title>
+
+</head>
+
+<body>
+
+<div class="screen-container">
+
+  <!-- HEADER -->
+
+  <section class="staff-header">
+
+    <h1>CHECK OUT</h1>
+
+    <div class="staff-info">
+
+      <p>
+        Employee:
+        <strong>Anna</strong>
+      </p>
+
+      <p>
+        Position:
+        <strong>Service Staff</strong>
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- TABLE LIST -->
+
+  <section class="queue-table-section">
+
+    <table class="queue-table">
+
+      <thead>
+
+        <tr>
+
+          <th>Table</th>
+          <th>Capacity</th>
+          <th>Status</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="tableManagementBody">
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+  <!-- SELECTED -->
+
+  <section class="dashboard-info-box">
+
+    <div>
+      Selected Table:
+      <strong id="selectedTable">
+        T02
+      </strong>
+    </div>
+
+    <div>
+      Check Out Customer:
+      <strong class="green-text"
+      id="selectedCustomer">
+
+        A-027
+
+      </strong>
+    </div>
+
+  </section>
+
+  <!-- BUTTONS -->
+
+  <section class="dashboard-buttons">
+
+    <button id="cancelCheckoutBtn"
+    class="white-btn">
+
+      Cancel
+
+    </button>
+
+    <button id="confirmCheckoutBtn"
+    class="green-btn">
+
+      Confirm
+
+    </button>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="staff-footer">
+    ©HTHN
+  </footer>
+
+</div>
+
+<script src="../js/checkOut.js"></script>
+
+</body>
+</html>

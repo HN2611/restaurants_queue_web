@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="../css/output.css">
+
+<link rel="stylesheet"
+href="../css/style.css">
+
+<title>Queue History</title>
+
+</head>
+
+<body>
+
+<div class="screen-container">
+
+  <!-- HEADER -->
+
+  <section class="staff-header">
+
+    <h1>QUEUE HISTORY</h1>
+
+    <div class="staff-info">
+
+      <p>
+        Employee:
+        <strong>Anna</strong>
+      </p>
+
+      <p>
+        Position:
+        <strong>Service Staff</strong>
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- SEARCH -->
+
+  <section class="history-search">
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search queue number..."
+    >
+
+  </section>
+
+  <!-- TABLE -->
+
+  <section class="queue-table-section">
+
+    <table class="queue-table">
+
+      <thead>
+
+        <tr>
+
+          <th>No</th>
+          <th>Guests</th>
+          <th>Check In</th>
+          <th>Check Out</th>
+          <th>Status</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="historyTableBody">
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+  <!-- BUTTONS -->
+
+  <section class="dashboard-buttons">
+
+    <button id="backBtn"
+    class="white-btn">
+
+      Back
+
+    </button>
+
+    <button id="refreshHistoryBtn"
+    class="white-btn">
+
+      Refresh
+
+    </button>
+
+    <button id="exportBtn"
+    class="green-btn">
+
+      Export Report
+
+    </button>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="staff-footer">
+    ©HTHN
+  </footer>
+
+</div>
+
+<script src="../js/queueHistory.js"></script>
+
+</body>
+</html>

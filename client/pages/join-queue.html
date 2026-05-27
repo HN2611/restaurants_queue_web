@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../css/output.css">
+  <link rel="stylesheet" href="../css/style.css">
+
+  <title>Join Queue</title>
+
+</head>
+
+<body class="bg-[#f4f4f4]">
+
+<div class="screen-container">
+
+  <!-- HEADER -->
+
+  <section class="top-header">
+    <h1>JOIN THE QUEUE</h1>
+  </section>
+
+  <!-- PEOPLE BOX -->
+
+  <section class="people-box">
+
+    <h2>
+      How Many Guests Are In Your Group?
+    </h2>
+
+    <div class="people-control">
+        <p id="errorMessage" class="error-message hidden">
+  You need to enter numbers like: 1, 2, 3 and less than 50.
+  Because we only have enough space for 50 people!
+</p>
+
+      <button id="minusBtn" class="control-btn">
+        -
+      </button>
+
+     <input
+  type="text"
+  id="peopleInput"
+  value="4"
+  class="people-input"
+/>
+
+      <button id="plusBtn" class="control-btn">
+        +
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- WAITING INFO -->
+
+  <section class="waiting-box">
+
+    <div class="waiting-item">
+      <span>Estimated Waiting Time:</span>
+      <strong id="waitTime">15 Mins</strong>
+    </div>
+
+    <div class="waiting-item">
+      <span>Current Queue Length:</span>
+      <strong id="queueLength">0 Groups</strong>
+    </div>
+
+  </section>
+
+  <!-- CONFIRM BUTTON -->
+
+  <button id="confirmBtn" class="confirm-btn">
+    Confirm & Get Queue Number
+  </button>
+
+  <!-- BENEFITS -->
+
+  <section class="benefit-section">
+
+    <p>Benefits:</p>
+
+    <ul>
+      <li>No physical waiting line</li>
+      <li>Realtime queue tracking</li>
+      <li>Notification before your turn</li>
+    </ul>
+
+  </section>
+
+</div>
+
+<script src="../js/joinQueue.js"></script>
+
+</body>
+</html>

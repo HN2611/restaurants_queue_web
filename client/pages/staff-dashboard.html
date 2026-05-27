@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="../css/output.css">
+
+<link rel="stylesheet"
+href="../css/style.css">
+
+<title>Dashboard Customer</title>
+
+</head>
+
+<body>
+
+<div class="screen-container">
+
+  <!-- HEADER -->
+
+  <section class="staff-header">
+
+    <h1>DASHBOARD CUSTOMER</h1>
+
+    <div class="staff-info">
+
+      <p>
+        Employee:
+        <strong id="employeeName">
+          Anna
+        </strong>
+      </p>
+
+      <p>
+        Position:
+        <strong id="employeePosition">
+          Service Staff
+        </strong>
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- NOW SERVING -->
+
+  <section class="now-serving-box">
+
+    <span>Now Serving:</span>
+
+   <strong id="nowServingCode">
+</strong>
+
+  </section>
+
+  <!-- DASHBOARD INFO -->
+
+  <section class="dashboard-info-box">
+
+    <div>
+      Total Waiting Groups:
+      <strong id="waitingGroups">
+        18
+      </strong>
+    </div>
+
+    <div>
+      Average Waiting Time:
+      <strong class="green-text">
+        25 mins
+      </strong>
+    </div>
+
+    <div>
+      Available Tables:
+      <strong>
+        10
+      </strong>
+    </div>
+
+  </section>
+
+  <!-- TABLE -->
+
+  <section class="queue-table-section">
+
+    <table class="queue-table">
+
+      <thead>
+
+        <tr>
+          <th>No</th>
+          <th>Guests</th>
+          <th>Wait</th>
+          <th>Status</th>
+        </tr>
+
+      </thead>
+
+      <tbody id="queueTableBody">
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+  <!-- BUTTONS -->
+
+  <section class="dashboard-buttons">
+
+    <button id="skipGuestBtn"
+    class="gray-btn">
+
+      Skip Guest
+
+    </button>
+
+    <button id="checkOutBtn"
+    class="white-btn">
+
+      Check Out
+
+    </button>
+
+    <button id="chooseGuestBtn"
+    class="green-btn">
+
+      Chose Guest
+
+    </button>
+
+  </section>
+
+  <!-- SECOND BUTTONS -->
+
+  <section class="dashboard-buttons second-buttons">
+
+    <button id="historyBtn"
+    class="white-btn">
+
+      Queue History
+
+    </button>
+
+    <button id="refreshBtn"
+    class="white-btn">
+
+      Refresh Queue
+
+    </button>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="staff-footer">
+    ©HTHN
+  </footer>
+
+</div>
+
+<!-- SKIP POPUP -->
+
+<div id="skipPopup"
+class="popup-overlay hidden">
+
+  <div class="popup-box">
+
+    <h2>
+      Skip Guest?
+    </h2>
+
+    <div class="popup-queue-number">
+
+      Queue Number:
+
+      <strong id="skipQueueCode">
+        A-023
+      </strong>
+
+    </div>
+
+    <button id="noSkipBtn"
+    class="keep-btn">
+
+      No
+
+    </button>
+
+    <button id="yesSkipBtn"
+    class="popup-cancel-btn">
+
+      Yes
+
+    </button>
+
+  </div>
+
+</div>
+
+<script src="../js/staffDashboard.js"></script>
+
+</body>
+</html>

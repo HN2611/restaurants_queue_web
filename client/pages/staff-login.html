@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../css/output.css">
+  <link rel="stylesheet" href="../css/style.css">
+
+  <title>Employee Login</title>
+
+</head>
+
+<body class="bg-[#f4f4f4]">
+
+<div class="screen-container">
+
+  <!-- HEADER -->
+
+  <section class="top-header">
+    <h1>LOGIN</h1>
+  </section>
+
+  <!-- WELCOME -->
+
+  <section class="welcome-login">
+
+    <p>
+      Welcome to Seafood Galaxy Restaurant
+    </p>
+
+    <h2>
+      EMPLOYEE LOGIN
+    </h2>
+
+  </section>
+
+  <!-- LOGIN FORM -->
+
+  <form id="loginForm" class="login-form">
+
+    <!-- USERNAME -->
+
+    <div class="form-group">
+
+      <label>
+        Username:
+      </label>
+
+      <input
+        type="text"
+        id="username"
+        required
+      >
+
+    </div>
+
+    <!-- PASSWORD -->
+
+    <div class="form-group">
+
+  <label>
+    Password:
+  </label>
+
+  <div class="password-wrapper">
+
+    <input
+      type="password"
+      id="password"
+      required
+    >
+
+    <button
+      type="button"
+      id="togglePassword"
+      class="toggle-password-btn"
+    >
+      Show
+    </button>
+
+  </div>
+
+</div>
+
+    <!-- ERROR -->
+
+    <p id="loginError" class="login-error hidden">
+      Invalid username or password
+    </p>
+
+    <!-- BUTTON -->
+
+    <button type="submit" class="login-btn">
+      Login
+    </button>
+
+  </form>
+
+  <!-- FOOTER -->
+
+  <footer class="login-footer">
+    ©HTHN
+  </footer>
+
+</div>
+
+<script src="../js/staffLogin.js"></script>
+
+</body>
+</html>

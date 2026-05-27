@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="../css/output.css">
+
+<link rel="stylesheet"
+href="../css/style.css">
+
+<title>Queue Detail</title>
+
+</head>
+
+<body>
+
+<div class="screen-container">
+
+  <!-- HEADER -->
+
+  <section class="staff-header">
+
+    <h1>QUEUE DETAIL MANAGEMENT</h1>
+
+    <div class="staff-info">
+
+      <p>
+        Employee:
+        <strong>Anna</strong>
+      </p>
+
+      <p>
+        Position:
+        <strong>Service Staff</strong>
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- QUEUE NUMBER -->
+
+  <section class="now-serving-box">
+
+    <span>Queue Number:</span>
+
+    <strong id="detailQueueCode">
+      A-027
+    </strong>
+
+  </section>
+
+  <!-- DETAIL BOX -->
+
+  <section class="dashboard-info-box detail-box">
+
+    <div>
+      Number Of Guests:
+      <strong id="detailGuests">
+        2
+      </strong>
+    </div>
+
+    <div>
+      Waiting Time:
+      <strong class="green-text"
+      id="detailWait">
+
+        15 mins
+
+      </strong>
+    </div>
+
+    <div>
+      Customer Status:
+      <strong id="detailStatus">
+        Near Turn
+      </strong>
+    </div>
+
+    <div>
+      Notification:
+      <strong>
+        Sent
+      </strong>
+    </div>
+
+  </section>
+
+  <!-- NOTES -->
+
+  <section class="notes-section">
+
+    <h3>Notes:</h3>
+
+    <textarea
+    id="noteInput"
+    placeholder="Write customer notes..."
+    ></textarea>
+
+  </section>
+
+  <!-- BUTTONS -->
+
+  <section class="dashboard-buttons">
+
+    <button id="cancelDetailBtn"
+    class="gray-btn">
+
+      Cancel
+
+    </button>
+
+    <button id="chooseTableBtn"
+    class="green-btn">
+
+      Chose Table
+
+    </button>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="staff-footer">
+    ©HTHN
+  </footer>
+
+</div>
+
+<script src="../js/queueDetail.js"></script>
+
+</body>
+</html>
